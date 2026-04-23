@@ -1,0 +1,5 @@
+node_modules/
+reports/
+*.log
+!payments-data.log
+.DS_Store

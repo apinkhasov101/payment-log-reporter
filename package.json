@@ -1,0 +1,16 @@
+{
+  "name": "payment-log-reporter",
+  "version": "1.0.0",
+  "description": "A CLI tool that parses payment processing logs and generates markdown reports",
+  "license": "ISC",
+  "author": "Arnold Pinkhasov",
+  "type": "commonjs",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
